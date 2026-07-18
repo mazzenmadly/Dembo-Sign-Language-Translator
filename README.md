@@ -51,10 +51,4 @@ As a conceptual project, implementing a continuous video-capturing wearable devi
 * **Data Minimization:** No video footage should be saved permanently; the system only extracts gesture coordinates and purges the frames immediately after translation.
 
 ---
-
-## 👥 Credits & Team
-Developed and envisioned with passion by **The Dembo Team**. 
-* **Project Concept & Visionary:** [Your Name or GitHub Profile Link]
-
----
 *Thank you for exploring Dembo! If you are an AI/Computer Vision developer or hardware engineer interested in bringing this concept to life, feel free to reach out.*
