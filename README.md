@@ -26,7 +26,6 @@ Dembo is a smart eco-system consisting of a wearable clip-on camera and a synchr
 3. **Smart Watch & Audio Output:** Translates the gestures into spoken human language via built-in speakers, or displays text/visual guides on the smartwatch screen for dynamic, two-way communication.
 
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=400&auto=format&fit=crop" alt="Wearable Tech Concept" width="300" style="border-radius: 8px;">
   <img src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?q=80&w=400&auto=format&fit=crop" alt="Smart Watch Concept" width="300" style="border-radius: 8px;">
 </p>
 
